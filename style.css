@@ -1,0 +1,33 @@
+
+*{
+    background-image: url("zoot.jpeg");
+    background-size: cover;
+    text-align: center;
+}
+
+h1{
+    background-color: rgba(255, 0, 0, 0.3);
+    background-image: none;
+}
+h2{
+    background-color: blue;
+    background-image: none;
+}
+h3{
+    background-color: green;
+    background-image: none;
+}
+p{
+    background-color: rgb(100,9,40);
+    background-image: none;
+}
+
+.gialluBellu{
+    background-color: rgba(255, 224, 69,0.2);
+    background-image: none;
+    text-align: center;
+}
+li{
+    background-color: rgba(240, 120, blue, 0.3);
+    background-image: none;
+}
